@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Problématique Métier & Cas d'Usage
+## 2. Problématique Métier et Cas d'Usage
 
 * **Contexte Business :** Industrie sidérurgique — l'acier est l'un des secteurs les plus énergivores. L'usine étudiée (DAEWOO Steel, Gwangyang, Corée du Sud) produit bobines, tôles et plaques d'acier. Sa facture d'électricité dépend de la quantité consommée, des pics de puissance appelée et de la qualité de l'énergie (puissance réactive, facteur de puissance). Sans anticipation, l'usine subit des pics coûteux, des dépassements de puissance souscrite et des émissions de CO2 évitables.
 * **Décision assistée ou automatisée :** Toutes les 15 minutes, le modèle **prévoit la consommation de l'heure à venir** (kWh à t + 1 h) à partir de l'historique récent des grandeurs électriques et du contexte de production. Si la consommation prévue dépasse un seuil de pointe, le système **émet une alerte** au responsable énergie / production pour décaler les opérations non critiques vers les heures creuses et vérifier la compensation de l'énergie réactive.
